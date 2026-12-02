@@ -15,7 +15,7 @@ android {
         versionCode = 2
         versionName = "1.0.1"
 
-        buildConfigField("String", "BASE_API_URL", "\"https://api.wargart.domainanda.com/api/index.php\"")
+        buildConfigField("String", "BASE_API_URL", "\"https://awranet.my.id/wargaRT/api/index.php\"")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
