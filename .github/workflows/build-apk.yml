@@ -124,9 +124,9 @@ jobs:
       - name: Build Debug & Release APK
         working-directory: android-app
         env:
-          WARGART_KEYSTORE_PASS: ${{ secrets.WARGART_KEYSTORE_PASS }}
-          WARGART_KEY_ALIAS: ${{ secrets.WARGART_KEY_ALIAS }}
-          WARGART_KEY_PASS: ${{ secrets.WARGART_KEY_PASS }}
+          WARGART_KEYSTORE_PASS: ${{ secrets.WARGART_KEYSTORE_PASS || 'WargaRT@2026' }}
+          WARGART_KEY_ALIAS: ${{ secrets.WARGART_KEY_ALIAS || 'wargart_release' }}
+          WARGART_KEY_PASS: ${{ secrets.WARGART_KEY_PASS || 'WargaRT@2026' }}
         run: |
           if [ -f "./gradlew" ]; then
             chmod +x ./gradlew
